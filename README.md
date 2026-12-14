@@ -1,1 +1,1 @@
-# MS-365-Administration-Homelab
+# Microsoft 365 Enterprise Administration
