@@ -1,6 +1,6 @@
 # Lab 02 –– Exchange Online & Mailbox Administration
 
-Jonas, Mitarbeiter der Sales Abteilung, wies mich auf Redundanzen bzgl. der einkommenden Mails für die Sales Abteilung hin. Mails würden mehrfach versendet werden und mehrfach beantwortet. Ich erhielt daher die Aufgabe ein freigegebenes Postfach für die Sales Abteilung zu erstellen, damit die Kommunikation besser geregelt ist. 
+Jonas, Mitarbeiter der Sales Abteilung, wies mich auf Redundanzen bzgl. der einkommenden Mails für die Sales Abteilung hin. Mails würden mehrfach versendet werden und mehrfach beantwortet. Ich erhielt daher die Aufgabe ein freigegebenes Postfach für die Sales Abteilung zu erstellen, damit die Kommunikation besser geregelt ist, wobei Jonas nur eine Lese Berechtigung anforderte. 
 
 ## Aktion
 - Ich habe ein freigegebenes Postfach für die Sales Abteilung erstellt und die Mitglieder der Sales Abteilung hinzugefügt
@@ -18,8 +18,15 @@ Schritte:
 <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/523adc3f-7ee2-407f-9922-465ec170eca7" />
 3. Testen ob die Mail angekommen ist im richtigen Format. Sales als Sender und nicht Sophie Lang
 <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/25353d8b-07bc-44b5-ab24-c4b05b5c539c" />
+4. freigegebenes Postfach zu Sophie's Outlook hinzufügen
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/059a8470-a01d-424e-8dc5-4569f1430146" />
+5. Check ob gesendete Mail auch unter Sales > Sent Items angezeigt wird. Ergebnis: NEIN
+6. Einstellung damit alle Mitglieder des freigegebenen Postfachs einsehen koennen, welche Mails versendet wurden
+<img width="590" height="552" alt="image" src="https://github.com/user-attachments/assets/28a9e7fb-c02f-4652-9fe0-253e60f380a1" />
+7. Test durch erneutes senden einer Mail an Martina
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/7c618f40-96e3-4005-8895-5ed496628efa" />
 
-ERFOLG!
+ERFOLG! Es wird angezeigt :)
 
 
 
