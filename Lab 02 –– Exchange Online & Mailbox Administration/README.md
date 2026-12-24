@@ -5,8 +5,8 @@ Jonas, Mitarbeiter der Sales Abteilung, wies mich auf Redundanzen bzgl. der eink
 ## Aktion
 - Ich habe ein freigegebenes Postfach für die Sales Abteilung erstellt und die Mitglieder der Sales Abteilung hinzugefügt
 <img width="591" height="881" alt="image" src="https://github.com/user-attachments/assets/77df7118-47b6-4516-8e99-d7d9bbb0dc9c" />
-<img width="590" height="752" alt="image" src="https://github.com/user-attachments/assets/3f1da6f0-81b1-4ff2-8828-69da1d968787" />
-<img width="592" height="748" alt="image" src="https://github.com/user-attachments/assets/8b83c38f-c327-43f8-8026-872b689f7685" />
+<img width="591" height="699" alt="image" src="https://github.com/user-attachments/assets/ab59bec6-04c9-4989-9d98-8604b649eafd" />
+<img width="594" height="728" alt="image" src="https://github.com/user-attachments/assets/9db54fb3-2876-4c2a-a6db-07368e1e4cb0" />
 
 ## Ergebnis
 
