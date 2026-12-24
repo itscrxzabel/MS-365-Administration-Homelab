@@ -36,6 +36,14 @@ Mir wurde die Aufgabe gegeben, dass jede Abteilung eine Sicherheitsgruppe mit dy
 
 - Dasselbe auch für alle anderen Abteilungen
 
+## Multi-Faktor-Authentifizierung
+
+Ich erhielt die Aufgabe von der Teamleitung, alle Konten mit einer Multi-Faktor-Authentifizierung zu schützen. Ich wurde darauf hingewiesen, dass ein Mitarbeiter kein Smartphone besitzt (Tastenhandy) und zwei Mitarbeiter keine MFA auf ihrem privaten Handy ausführen moechten (Privatsphäre). 
+
+
+
+
+
 
 
 
