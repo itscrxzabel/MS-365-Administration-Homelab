@@ -25,11 +25,11 @@ Mir wurde die Aufgabe gegeben, dass jede Abteilung eine Sicherheitsgruppe mit dy
 <img width="1655" height="778" alt="image" src="https://github.com/user-attachments/assets/7b683a00-a0b6-40f9-915d-7c0558f709be" />
 
 - Wie im Bild zusehen, wurde die neue Sicherheitsgruppe für Sales eingerichtet
-- Testen wir dass ganze mit Anlegen eines neuen Users: Tom Welling, zur HR Abteilung
+- Testen wir dass ganze mit Anlegen einer neuen Sicherheitsgruppe `SG-HR` für die HR Abteilung und dem neuen User `Tom Welling`
 
 <img width="1656" height="826" alt="image" src="https://github.com/user-attachments/assets/b6881f47-342f-43d6-9911-f771571325ee" />
 
-- Das Bild zeigt, dass der neue Recruiter der HR Abteilung Tom Welling, zur SG-HR hinzugefügt wurde
+- Das Bild zeigt, dass der neue Recruiter der HR Abteilung Tom Welling, zur `SG-HR` hinzugefügt wurde
 - Zudem wurde ihm automatisch die Lizenz zugewiesen, die für SG-HR eingestellt wurde
 
 <img width="1656" height="777" alt="image" src="https://github.com/user-attachments/assets/bf69c533-a825-4bfe-bb47-b81b4bfb59a6" />
