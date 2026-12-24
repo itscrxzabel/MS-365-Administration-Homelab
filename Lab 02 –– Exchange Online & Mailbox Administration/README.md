@@ -8,14 +8,21 @@ Jonas, Mitarbeiter der Sales Abteilung, wies mich auf Redundanzen bzgl. der eink
 <img width="590" height="752" alt="image" src="https://github.com/user-attachments/assets/3f1da6f0-81b1-4ff2-8828-69da1d968787" />
 <img width="592" height="748" alt="image" src="https://github.com/user-attachments/assets/8b83c38f-c327-43f8-8026-872b689f7685" />
 
-# Senden im Auftrag von Sales 
+## Ergebnis
 
-Nun sollte der Empfänger einer Mail bei einer eingehenden Mail Sales als Sender übermittelt bekommen anstatt dem Mitglied des freigegebenem Postfachs.
+Nun teste ich ob eine Mail ausgehend von Sophie, Mitglied des freigegebenen Postfachs `Sales` auch beim Empfänger ankommt.
 
-## Aktion 
+Schritte: 
+1. Einloggen als Sophie im privaten Browser in outlook.office.com
+2. Senden einer Test Mail an Martina Keller mit from: sales@abelshomelabs.onmicrosoft.com
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/523adc3f-7ee2-407f-9922-465ec170eca7" />
+3. Testen ob die Mail angekommen ist im richtigen Format. Sales als Sender und nicht Sophie Lang
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/25353d8b-07bc-44b5-ab24-c4b05b5c539c" />
 
-- Um dies zu ermoeglichen navigierte ich zu admin.cloud.microsoft > Teams und Gruppen > freigegenebene Postfächer und erteilte Sophie die Berechtigung `Senden im Auftrag von`
-<img width="591" height="940" alt="image" src="https://github.com/user-attachments/assets/1057e8c7-3751-47be-8c40-97a65a6be63b" />
+ERFOLG!
+
+
+
 
 
 
