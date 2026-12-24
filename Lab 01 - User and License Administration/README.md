@@ -54,7 +54,6 @@ Meine Aufgabe ist es MFA für alle zwölf Mitarbeiter und die Admin-Konten durch
 
 <img width="444" height="370" alt="01-proof-mfa" src="https://github.com/user-attachments/assets/faca1df5-f0ac-4266-9198-f81b158b2233" />\
 <img width="440" height="497" alt="02-proof-mfa" src="https://github.com/user-attachments/assets/9154f661-3206-48da-809b-37f5a2d7dc2e" />
-<img width="1920" height="1032" alt="03-proof-mfa" src="https://github.com/user-attachments/assets/63c1b46c-f9b9-44e0-9068-fde8c6df132e" />
 <img width="1655" height="990" alt="04-proof-mfa" src="https://github.com/user-attachments/assets/1ea597b6-d98d-41d8-91d1-28b61557b476" />
 
 
